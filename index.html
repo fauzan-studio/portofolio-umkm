@@ -4,58 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kopi Senja Nusantara - Katalog & Order</title>
-  <script src="https://tailwindcss.com"></script>
+  <style>
+    body { font-family: sans-serif; background-color: #fffbeb; color: #292524; margin: 0; padding: 0; }
+    header { background-color: #78350f; color: white; padding: 36px 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 26px; }
+    header p { color: #fde68a; font-size: 14px; margin: 8px 0 14px; }
+    .badge { background-color: #92400e; display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 12px; }
+    main { max-width: 450px; margin: 0 auto; padding: 20px; }
+    h2 { font-size: 18px; border-bottom: 2px solid #78350f; padding-bottom: 6px; margin-bottom: 16px; }
+    .card { background: white; padding: 16px; border-radius: 12px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.06); }
+    .card h3 { margin: 0 0 4px; font-size: 16px; }
+    .card p { margin: 0; font-size: 12px; color: #78716c; }
+    .price { font-weight: bold; color: #78350f; font-size: 15px; margin-left: 10px; }
+    .btn-wa { display: block; background-color: #16a34a; color: white; text-align: center; text-decoration: none; font-weight: bold; padding: 14px; border-radius: 12px; margin-top: 24px; }
+    .note { text-align: center; font-size: 11px; color: #a8a29e; margin-top: 10px; }
+  </style>
 </head>
-<body class="bg-amber-50 text-stone-800 font-sans">
-
-  <!-- Header -->
-  <header class="bg-amber-900 text-white py-10 px-6 text-center shadow-md">
-    <h1 class="text-3xl font-bold tracking-wide">Kopi Senja Nusantara</h1>
-    <p class="text-amber-200 mt-2 text-sm">Kopi Susu Gula Aren Asli & Camilan Hangat Setiap Hari</p>
-    <div class="mt-4 inline-block bg-amber-800 px-4 py-1 rounded-full text-xs">
-      Buka: 09.00 – 22.00 WIB | Jl. Merdeka No. 12
-    </div>
+<body>
+  <header>
+    <h1>Kopi Senja Nusantara</h1>
+    <p>Kopi Susu Gula Aren Asli & Camilan Hangat Setiap Hari</p>
+    <div class="badge">Buka: 09.00 – 22.00 WIB | Jl. Merdeka No. 12</div>
   </header>
-
-  <!-- Menu Katalog -->
-  <main class="max-w-md mx-auto p-6">
-    <h2 class="text-xl font-bold mb-4 border-b-2 border-amber-800 pb-1">Menu Favorit</h2>
-    
-    <div class="space-y-4">
-      <div class="bg-white p-4 rounded-xl shadow-sm flex justify-between items-center">
-        <div>
-          <h3 class="font-bold text-lg">Es Kopi Susu Senja</h3>
-          <p class="text-xs text-stone-500">Espresso robusta, susu segar, gula aren organik</p>
-        </div>
-        <span class="font-bold text-amber-900">Rp18.000</span>
-      </div>
-
-      <div class="bg-white p-4 rounded-xl shadow-sm flex justify-between items-center">
-        <div>
-          <h3 class="font-bold text-lg">Americano Dingin</h3>
-          <p class="text-xs text-stone-500">100% biji kopi arabika pilihan, segar tanpa gula</p>
-        </div>
-        <span class="font-bold text-amber-900">Rp15.000</span>
-      </div>
-
-      <div class="bg-white p-4 rounded-xl shadow-sm flex justify-between items-center">
-        <div>
-          <h3 class="font-bold text-lg">Roti Bakar Cokelat Keju</h3>
-          <p class="text-xs text-stone-500">Roti tebal panggang mentega dengan topping melimpah</p>
-        </div>
-        <span class="font-bold text-amber-900">Rp16.000</span>
-      </div>
+  <main>
+    <h2>Menu Favorit</h2>
+    <div class="card">
+      <div><h3>Es Kopi Susu Senja</h3><p>Espresso robusta, susu segar, gula aren organik</p></div>
+      <span class="price">Rp18.000</span>
     </div>
-
-    <!-- Tombol Order WhatsApp -->
-    <div class="mt-8 text-center">
-      <a href="https://wa.me" 
-         class="block w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg transition">
-        Pesan Sekarang via WhatsApp
-      </a>
-      <p class="text-xs text-stone-400 mt-3">*Tampilan demo katalog website UMKM</p>
+    <div class="card">
+      <div><h3>Americano Dingin</h3><p>100% biji kopi arabika pilihan, segar tanpa gula</p></div>
+      <span class="price">Rp15.000</span>
     </div>
+    <div class="card">
+      <div><h3>Roti Bakar Cokelat Keju</h3><p>Roti tebal panggang mentega dengan topping melimpah</p></div>
+      <span class="price">Rp16.000</span>
+    </div>
+    <a href="https://wa.me" class="btn-wa">Pesan Sekarang via WhatsApp</a>
+    <p class="note">*Tampilan demo katalog website UMKM</p>
   </main>
-
 </body>
 </html>
